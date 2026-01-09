@@ -1,0 +1,35 @@
+{% extends 'webnf/base.html' %}
+{% load static %}
+{% block content %}
+<h2 class="mb-5 text-center">Gallery Foto</h2>
+
+<div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-4">
+    {% for i in "123"|make_list %}
+    <div class="col">
+        <div class="card h-100 shadow border-0 rounded">
+            <div class="image-container position-relative overflow-hidden" style="padding-top: 75%;">
+                <img src="{% static 'images/'|add:i|add:'.jpg' %}" 
+                     alt="Foto {{ i }}" 
+                     class="position-absolute top-0 start-0 w-100 h-100 img-hover-scale"
+                     style="object-fit: contain;">
+            </div>
+            <div class="card-body text-center">
+                <p class="card-text fw-semibold mb-0">Foto {{ i }}</p>
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+
+<style>
+.img-hover-scale {
+    transition: transform 0.3s ease;
+}
+.img-hover-scale:hover {
+    transform: scale(1.05);
+}
+.image-container {
+    background-color: #f8f9fa;
+}
+</style>
+{% endblock %}

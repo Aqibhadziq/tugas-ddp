@@ -1,0 +1,34 @@
+{% extends 'webnf/base.html' %}
+{% load static %}
+{% block content %}
+<h2 class="mb-4">Gallery</h2>
+
+<div class="row g-4"> 
+    <div class="col-md-4">
+        <div class="card shadow-sm">
+            <img src="{% static 'images/1.jpg' %}" class="card-img-top img-fluid" alt="Foto 1" style="height: 250px; object-fit: cover;">
+            <div class="card-body">
+                <p class="card-text text-center">Foto 1</p>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-4">
+        <div class="card shadow-sm">
+            <img src="{% static 'images/2.jpg' %}" class="card-img-top img-fluid" alt="Foto 2" style="height: 250px; object-fit: cover;">
+            <div class="card-body">
+                <p class="card-text text-center">Foto 2</p>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-4">
+        <div class="card shadow-sm">
+            <img src="{% static 'images/3.jpg' %}" class="card-img-top img-fluid" alt="Foto 3" style="height: 250px; object-fit: cover;">
+            <div class="card-body">
+                <p class="card-text text-center">Foto 3</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
